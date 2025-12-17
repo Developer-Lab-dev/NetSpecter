@@ -1,0 +1,10 @@
+*.log
+*.pcap
+active_ips.json
+__pycache__/
+*.py[cod]
+.DS_Store
+data/*
+logs/*
+!data/.gitkeep
+!logs/.gitkeep
